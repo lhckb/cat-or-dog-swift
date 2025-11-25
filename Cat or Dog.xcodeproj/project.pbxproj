@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		6F16F57A2ED05E2C009F9367 /* CatsAndDogsModel.mlpackage in Sources */ = {isa = PBXBuildFile; fileRef = 6F16F5792ED05E2C009F9367 /* CatsAndDogsModel.mlpackage */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		6F16F55B2ECF9AEE009F9367 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,6 +31,7 @@
 		6F16F54B2ECF9AED009F9367 /* Cat or Dog.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Cat or Dog.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		6F16F55A2ECF9AEE009F9367 /* Cat or DogTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Cat or DogTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 		6F16F5642ECF9AEE009F9367 /* Cat or DogUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Cat or DogUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		6F16F5792ED05E2C009F9367 /* CatsAndDogsModel.mlpackage */ = {isa = PBXFileReference; lastKnownFileType = folder.mlpackage; path = CatsAndDogsModel.mlpackage; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -79,6 +84,7 @@
 				6F16F55D2ECF9AEE009F9367 /* Cat or DogTests */,
 				6F16F5672ECF9AEE009F9367 /* Cat or DogUITests */,
 				6F16F54C2ECF9AED009F9367 /* Products */,
+				6F16F5792ED05E2C009F9367 /* CatsAndDogsModel.mlpackage */,
 			);
 			sourceTree = "<group>";
 		};
@@ -236,6 +242,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				6F16F57A2ED05E2C009F9367 /* CatsAndDogsModel.mlpackage in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -400,6 +407,8 @@
 				DEVELOPMENT_TEAM = ZS67S3JQP6;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "We need access to your camera so you can take pictures of cats and dogs in-app";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "We need to access your library for you to send us cat and dog pictures";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -432,6 +441,8 @@
 				DEVELOPMENT_TEAM = ZS67S3JQP6;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "We need access to your camera so you can take pictures of cats and dogs in-app";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "We need to access your library for you to send us cat and dog pictures";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
